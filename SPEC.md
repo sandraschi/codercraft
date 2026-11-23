@@ -102,7 +102,7 @@ Built with `egui 0.37` and `eframe`:
 
 ---
 
-## 5. FastMCP 2024-11-05 Tool Registry (`codercraft-mcp`)
+## 5. FastMCP 2026-07-28 Tool Registry (`codercraft-mcp`)
 
 Stdio JSON-RPC tools exposed to Claude, Antigravity, and fleet subagents:
 - `codercraft_status`

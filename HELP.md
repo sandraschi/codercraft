@@ -31,7 +31,7 @@
 6. **Fleet Craft Project Depot**:
    - Embedded mission control for all 12 local-first Craft applications (DatabaseCraft, AppCraft, RobotCraft, MoneyCraft, DJCraft, ModCraft, WriterCraft, CoderCraft, TravelCraft, MakerCraft, SportsCraft, DemoCraft).
    - Live non-blocking TCP socket probing measures exact network round-trip ping latencies (`● ONLINE (1ms)` / `○ OFFLINE`).
-7. **FastMCP 2024-11-05 Dual Server & Client**:
+7. **FastMCP 2026-07-28 Dual Server & Client**:
    - 100% JSON-RPC 2.0 stdio server (`codercraft-cli --mcp`) exposing tools for file I/O, regex grep, AST symbols, planning, patching, fleet probing, and swarm monitoring.
 8. **Zero-Panic Safety Guarantee**:
    - Enforces `#![deny(clippy::unwrap_used)]`, `#![deny(clippy::expect_used)]`, and `#![deny(clippy::panic)]` across all workspace crates.
@@ -49,7 +49,7 @@
 | **Swarm Visualization** | None | Text-based subagent logs | Subagent tree in chat | **Interactive Bézier Spaghetti Node Graph (ComfyUI / MaterialCraft style)** |
 | **Multi-Buffer Editor** | Read-only artifacts | Integrated file diffs | Integrated Monaco editor | **Native Multi-Buffer Editor with AST Symbol Jump Outline** |
 | **Fleet / Multi-Project Mission Control** | None | Single repo context | Cross-directory navigation | **Built-in Fleet Depot with live TCP socket probing for 12 Craft apps** |
-| **MCP Protocol Support** | Client only | Client & Server (TypeScript) | Client & Server (Python/Node) | **FastMCP 2024-11-05 JSON-RPC Server & Client in native Rust** |
+| **MCP Protocol Support** | Client only | Client & Server (TypeScript) | Client & Server (Python/Node) | **FastMCP 2026-07-28 JSON-RPC Server & Client in native Rust** |
 | **Your data & offline AI** | Lives on Anthropic's servers | Cloud + your machine | Cloud-driven | **Stays on your machine (`craft-ai-core` Ollama, cloud optional)** |
 | **Compiler & Lint Containment** | None | Shell command execution | Harness verification | **Self-healing stigmergic loop + Zero-Panic compiler denies** |
 

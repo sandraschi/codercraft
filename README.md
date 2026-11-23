@@ -17,7 +17,7 @@ Tell Cursor, Claude, Antigravity, or OpenCode: **Install this.**
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts\install-craft.ps1
 ```
 
-Installs the Windows app, the CLI, and the MCP bundle.
+Installs the Windows app and the CLI (Start Menu shortcut, CLI on the user PATH). `-RegisterClients` also registers the MCP exe with the IDEs that are installed. `-Clients cursor,claude-desktop` limits that list. `-Mcpb` installs the Claude Desktop extension bundle.
 
 ---
 
@@ -55,7 +55,7 @@ Installs the Windows app, the CLI, and the MCP bundle.
 | **Swarm Visualization** | None | Text-based logs | Subagent tree | **Interactive Bézier Spaghetti Node Graph** |
 | **Code Editor** | Read-only artifacts | Basic file diffs | Monaco editor | **Multi-Buffer Studio with AST Symbol Jump Outline** |
 | **Fleet Project Depot** | None | Single directory | Cross-repo navigation | **Built-in Depot with live TCP port probing (12 apps)** |
-| **MCP Protocol** | Client only | Client & Server (TS) | Client & Server (Py/Node) | **FastMCP 2024-11-05 JSON-RPC Server & Client (Rust)** |
+| **MCP Protocol** | Client only | Client & Server (TS) | Client & Server (Py/Node) | **FastMCP 2026-07-28 JSON-RPC Server & Client (Rust)** |
 | **Your data** | Lives on Anthropic's servers | Cloud + your machine | Cloud-driven | **Stays on your machine (`craft-ai-core` Ollama, cloud optional)** |
 
 For complete documentation, see [`HELP.md`](file:///D:/Dev/repos/codercraft/HELP.md), [`PRD.md`](file:///D:/Dev/repos/codercraft/PRD.md), and [`SPEC.md`](file:///D:/Dev/repos/codercraft/SPEC.md).
@@ -71,7 +71,7 @@ For complete documentation, see [`HELP.md`](file:///D:/Dev/repos/codercraft/HELP
 # Launch Desktop IDE Studio
 .\target\debug\codercraft.exe
 
-# Start MCP 2024-11-05 Stdio Server
+# Start MCP 2026-07-28 Stdio Server
 .\target\debug\codercraft-cli.exe --mcp
 
 # Inspect Fleet Depot with live TCP pings

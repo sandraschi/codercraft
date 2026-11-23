@@ -6,12 +6,12 @@ CoderCraft is a local-first agentic desktop development studio and MCP server bu
 ## Architecture & Crates
 - `crates/codercraft-core`: File tree scanning, instruction discovery (`AGENTS.md`, `CLAUDE.md`, `.cursorrules`), linter abstraction (Clippy, Ruff, Biome), shell runner, and unified command dispatch bus.
 - `crates/codercraft-agent`: Dual-mode agent loop (`Plan` for exploration and structured architecture roadmaps, `Build` for active code synthesis and refactoring proposals), wired to `craft-ai-core` for local (Ollama) and cloud (Claude, GPT, DeepSeek) token telemetry.
-- `crates/codercraft-mcp`: MCP 2024-11-05 stdio server (`codercraft-cli --mcp`) and CLI client.
+- `crates/codercraft-mcp`: MCP 2026-07-28 stdio server (`codercraft-cli --mcp`) and CLI client.
 - `crates/codercraft-app`: Native immediate-mode egui desktop studio with central chat stream, collapsible thinking/plan blocks, diff inspector with green/red syntax highlighting, extensible MCP and terminal sidebars, and dark/light themes.
 
 ## Port & Protocol
 - Control & UI Port: `14128` (assigned in `mcp-central-docs/operations/WEBAPP_PORTS.md`).
-- MCP Transport: Stdio JSON-RPC 2.0 (MCP 2024-11-05 standard).
+- MCP Transport: Stdio JSON-RPC 2.0 (MCP 2026-07-28 standard).
 
 ## Running
 ```powershell

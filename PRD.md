@@ -70,7 +70,7 @@ Direct integration into all fleet applications with standardized port mappings:
 
 Each project card provides one-click `[🚀 Start App]`, `[📂 Open in IDE]`, and `[🌐 Webapp]`.
 
-### 3.3 FastMCP 2024-11-05 Server & Client
+### 3.3 FastMCP 2026-07-28 Server & Client
 - Headless stdio server (`codercraft-cli --mcp`) communicating over JSON-RPC 2.0.
 - Standard tools for file read/write/edit, grep searching, workspace indexing, architectural planning, code refactoring, AST symbol extraction, TCP socket fleet depot probing, and swarm monitoring.
 

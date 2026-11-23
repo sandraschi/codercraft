@@ -23,7 +23,7 @@ pub mod permissions;
 pub mod pomerado;
 pub mod sessions;
 
-/// Minimal MCP 2024-11-05 stdio *client*: spawn any MCP server, run the
+/// Minimal MCP 2026-07-28 stdio *client*: spawn any MCP server, run the
 /// initialize handshake, then `tools/list` / `tools/call` in one shot.
 ///
 /// Design notes:
@@ -166,7 +166,7 @@ pub mod mcp_client {
                 "id": 1,
                 "method": "initialize",
                 "params": {
-                    "protocolVersion": "2024-11-05",
+                    "protocolVersion": "2026-07-28",
                     "capabilities": {},
                     "clientInfo": { "name": "codercraft", "version": super::APP_VERSION }
                 }
@@ -1934,7 +1934,7 @@ pub async fn dispatch(cmd: Command, store: &DatabaseStore) -> Value {
                     "Multi-Display Quad Layout architecture (Displays 1, 2, 3, 4)",
                     "Fleet Project Depot with active non-blocking TCP socket probing for 12 Craft apps",
                     "Multi-Buffer Code Studio with AST symbol outline extraction and jump navigation",
-                    "FastMCP 2024-11-05 JSON-RPC stdio server and client",
+                    "FastMCP 2026-07-28 JSON-RPC stdio server and client",
                     "Zero-panic containment (#![deny(clippy::unwrap_used)])"
                 ]
             })
@@ -1971,7 +1971,7 @@ pub async fn dispatch(cmd: Command, store: &DatabaseStore) -> Value {
                         "runtime": "100% Native Rust (egui 0.37 + wgpu) (~35MB RAM)",
                         "startup_ms": 25,
                         "multi_display": "Native Quad-Display Viewports (Displays 1, 2, 3, 4)",
-                        "mcp": "FastMCP 2024-11-05 JSON-RPC Server & Client (Rust)",
+                        "mcp": "FastMCP 2026-07-28 JSON-RPC Server & Client (Rust)",
                         "sovereignty": "100% Sovereign Offline-First (craft-ai-core)",
                         "fleet_control": "Built-in Fleet Depot with live TCP socket probing (12 Craft apps)",
                         "swarm_graph": "Interactive Bézier Spaghetti Node Graph (ComfyUI / MaterialCraft style)"

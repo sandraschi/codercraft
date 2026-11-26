@@ -60,6 +60,8 @@ Installs the Windows app and the CLI (Start Menu shortcut, CLI on the user PATH)
 
 For complete documentation, see [`HELP.md`](file:///D:/Dev/repos/codercraft/HELP.md), [`PRD.md`](file:///D:/Dev/repos/codercraft/PRD.md), and [`SPEC.md`](file:///D:/Dev/repos/codercraft/SPEC.md).
 
+Crate sub-READMEs: [`codercraft-core`](crates/codercraft-core/README.md) · [`codercraft-agent`](crates/codercraft-agent/README.md) · [`codercraft-mcp`](crates/codercraft-mcp/README.md) · [`codercraft-app`](crates/codercraft-app/README.md).
+
 ---
 
 ## Quickstart & Verification
